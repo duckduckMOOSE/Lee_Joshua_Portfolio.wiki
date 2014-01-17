@@ -1,1 +1,8 @@
-Welcome to the Lee_Joshua_Programming_Portfolio wiki!
+Welcome to my portfolio.
+
+This site contains 5 projects:
+-Glassline Project
+-Rollercoaster Simulation
+-Raytracer Project
+-Starfox Project
+-Factory Project
