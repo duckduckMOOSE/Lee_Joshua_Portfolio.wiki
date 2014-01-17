@@ -1,7 +1,5 @@
 ####Welcome to my portfolio.
 
-
-
 This site contains 5 projects:
 
 * Glassline Project
