@@ -2,12 +2,12 @@
 
 This site contains 5 projects:
 
-* [Glassline Project](Glassline Project)
+* [Glassline Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Glassline-Project)
 
-* [Rollercoaster Simulation]()
+* [Rollercoaster Simulation](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Rollercoaster-Simulation)
 
-* [Raytracer Project]()
+* [Raytracer Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Raytracer-Project)
 
-* [Starfox Project]()
+* [Starfox Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project)
 
 * [Factory Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Factory-Project)
