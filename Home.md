@@ -10,4 +10,4 @@ This site contains 5 projects:
 
 * [Starfox Project]()
 
-* [Factory Project]()
+* [Factory Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Factory-Project)
