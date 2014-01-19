@@ -4,4 +4,4 @@ Created a raytracer from scratch.  Can render triangles and spheres with Phong s
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/000.jpg)
 
-Click [https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Raytracer%20Code%20Excerpts) to view code excerpt.
+Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Raytracer%20Code%20Excerpts) to view code excerpt.
