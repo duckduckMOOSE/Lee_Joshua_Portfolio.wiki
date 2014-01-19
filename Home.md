@@ -1,6 +1,6 @@
 ####Welcome to my portfolio.
 
-This site contains 5 projects:
+This site contains 4 projects:
 
 * [Glassline Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Glassline-Project)
 
