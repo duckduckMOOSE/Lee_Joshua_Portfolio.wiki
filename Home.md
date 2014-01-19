@@ -9,5 +9,3 @@ This site contains 5 projects:
 * [Raytracer Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Raytracer-Project)
 
 * [Starfox Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project)
-
-* [Factory Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Factory-Project)
