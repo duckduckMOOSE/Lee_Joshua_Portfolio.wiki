@@ -2,6 +2,12 @@ Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/t
 
 Using OpenGL libraries, I created a simulated rollercoaster ride.  The concepts displayed in this project include the creation of spline curves, 3D objects, lights, textures, and animation.
 
+#####**SKYBOX AND TEXTURE**
+
+The skybox and the slats in the rollercoaster are made from GL_QUADS.  As shown, they are also textured with an alpine mountain and wood jpeg, respectively.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Skybox%20and%20Texture.jpg)
+
 #####**SPLINE SHOWCASE**
 
 Using the Catmull-Rom spline equation, my rollercoaster is drawn through a list of hundreds of control vertices.  The coordinates of these control vertices are read in from a separate text file. 
