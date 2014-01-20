@@ -2,7 +2,7 @@ Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/t
 
 In the Glassline Project, my team was given all of the GUI elements representing a glass factory.  Our team goal was to create an agent-based system that would allow maximum throughput of glass through the factory line.  The catch is that each machine in the line requires time to process a piece of glass and can only process one piece at a time.  Using agents, we had to come up with an agent messaging system that would prevent glass collision in the factory line.
 
-Furthermore, We were required to create "Non-Normative" events that would cause machines in our factory to break.  In the event of such breaks, our agents were required to handle and fix the problem. 
+Furthermore, We were required to create "Non-Normative" events that would cause machines in our factory to break.  In the event of such breaks, our agents were required to handle the problem until the problem is resolved. 
 
 #####**INITIAL PROGRAM VIEW**
 
