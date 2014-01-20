@@ -14,4 +14,10 @@ This spiky green projectile tracks enemy movement.  It does good damage, but req
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Starfox%20Code%20Excerpts/Images/Homing%20Shot.jpg)
 
+#####**BOMB**
+
+This projectile has a timed fuse and explodes for high damage with a large area of effect.  Pick your shots carefully because you only have three.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Starfox%20Code%20Excerpts/Images/Bomb.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Starfox%20Code%20Excerpts) to view code excerpt.
