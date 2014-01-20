@@ -8,4 +8,10 @@ The primary cannons are rapid fire but do low damage.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Starfox%20Code%20Excerpts/Images/Primary%20Cannons.jpg)
 
+#####**HOMING SHOT**
+
+This spiky green projectile tracks enemy movement.  It does good damage, but requires a charging period by holding down the fire trigger.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Starfox%20Code%20Excerpts/Images/Homing%20Shot.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Starfox%20Code%20Excerpts) to view code excerpt.
