@@ -10,4 +10,11 @@ The panels on the right allow the user to create glass variants, produce mass qu
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Initial%20Picture.jpg)
 
+#####**CREATE GLASS TYPE**
+
+
+
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Create%20Glass%20Type.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
