@@ -4,7 +4,7 @@ Using OpenGL libraries, I created a simulated rollercoaster ride.  The concepts 
 
 #####**SKYBOX AND TEXTURE**
 
-The skybox and the slats in the rollercoaster are made from GL_QUADS.  As shown, they are also textured with an alpine mountain and wood jpeg, respectively.
+The skybox and the slats in the rollercoaster are made from GL_QUADS.  As shown, they have been textured with an Alpine Mountain and Wood jpeg, respectively.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Skybox%20and%20Texture.jpg)
 
