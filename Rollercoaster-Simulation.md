@@ -10,7 +10,7 @@ The skybox and the slats in the rollercoaster are made from GL_QUADS.  As shown,
 
 #####**SPLINE SHOWCASE**
 
-Using the Catmull-Rom spline equation, my rollercoaster is drawn through a list of hundreds of control vertices.  The coordinates of these control vertices are read in from a separate text file. 
+My rollercoaster is drawn through a list of hundreds of control vertices using the Catmull-Rom spline equation.  The control vertex coordinates are read in from a separate text file. 
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Spline%20Showcase.jpg)
 
