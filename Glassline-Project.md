@@ -6,6 +6,8 @@ Furthermore, We were required to create "Non-Normative" events that would cause 
 
 #####**INITIAL PROGRAM VIEW**
 
+The panels on the right allow the user to create glass variants, produce mass quantities of them in the factory, or to break machines in the factory.  The panel on the left is a visual representation of the factory floor.
+
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Initial%20Picture.jpg)
 
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
