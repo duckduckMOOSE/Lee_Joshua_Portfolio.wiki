@@ -12,4 +12,6 @@ The triangle in the background can receive shadows from both spheres and other t
 
 The sphere in the background can receive shadows from both triangles and other spheres.
 
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/001.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Raytracer%20Code%20Excerpts) to view code excerpt.
