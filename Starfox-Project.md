@@ -2,6 +2,8 @@ Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/t
 
 Starfox is written in C#.  The goal of this team project was to recreate Starfox with Microsoft XNA libraries.  I was personally in charge of the creation and importing of all models, texturing, lighting, and level design.  I also handled damage taken to ship during environment collisions. 
 
+NOTE:  "GameplayScreen.cs" is where we combined and connected each individual team member's work into a coherent whole. We worked on this part of the code together.
+
 #####**PRIMARY CANNONS**
 
 The primary cannons are rapid fire but do low damage.
