@@ -28,10 +28,16 @@ In this picture, we can see that the truck is taking a finished piece of glass o
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Glass%20Pileup.jpg)
 
-#####**NON-NORMATIVE-PANEL**
+#####**NON-NORMATIVE PANEL**
 
 This panel allows you to create non-normative scenarios.  In other words, you can manually break any component in the factory.  When you're done glorying in the ensuing chaos, you can also fix the factory components.  Full lists of the components are in the dropdown menus.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Non%20Norm%20Panel.jpg)
+
+#####**CREATING A NON-NORMATIVE SCENARIO**
+
+Let's say we want to break the "Painter" machine (the one with spray cans).  We would go into the dropdown menu, select "Painter" and click the "Break" button.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Break%20Painter.jpg)
 
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
