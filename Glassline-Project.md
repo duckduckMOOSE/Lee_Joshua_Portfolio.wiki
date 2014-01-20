@@ -10,7 +10,7 @@ The panels on the right allow the user to create glass variants, produce mass qu
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Initial%20Picture.jpg)
 
-#####**INITIAL PROGRAM VIEW**
+#####**CREATE A GLASS TYPE**
 
 The first step is to define a type of glass to be created in the factory.  The text field allows you to name the glass type you're creating.  The checkboxes define which machines should do work on the piece of glass.  For instance, if you unchecked "Breakout" and "UVLamp", all machines except for those two would process and alter the piece of glass.
 
