@@ -4,7 +4,7 @@ In the Glassline Project, my team was given all of the GUI elements representing
 
 Furthermore, We were required to create "Non-Normative" events that would cause machines in our factory to break.  In the event of machines breaking, our agents were required to handle the problem until the problem was resolved. 
 
-I'm personally responsible for the interactions in the last third of the factory line.  All machines starting with the Painter(the one with the spray cans) to the end.
+I'm personally responsible for the interactions in the last third of the factory line.  All machines starting with the Painter(the one with the spray cans) until the truck(blue with a gray pallet).
 
 #####**INITIAL PROGRAM VIEW**
 
