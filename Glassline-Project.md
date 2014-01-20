@@ -4,6 +4,8 @@ In the Glassline Project, my team was given all of the GUI elements representing
 
 Furthermore, We were required to create "Non-Normative" events that would cause machines in our factory to break.  In the event of such breaks, our agents were required to handle and fix the problem. 
 
+#INITIAL PROGRAM VIEW
+
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Initial%20Picture.jpg)
 
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
