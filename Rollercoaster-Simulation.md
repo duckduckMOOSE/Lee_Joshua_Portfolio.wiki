@@ -1,6 +1,6 @@
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Rollercoaster%20Simulation%20Code%20Excerpts) to view code excerpt.
 
-The Rollercoaster Simulation is written in C++.  Using OpenGL libraries, I created a simulated rollercoaster ride.  The concepts displayed in this project include the creation of spline curves, 3D objects, lights, textures, and animation.  A movie file showcasing the animation, and an informative README are provided with the code excerpt.
+The Rollercoaster Simulation is written in C++ using OpenGL libraries.  The concepts displayed in this project include the creation of spline curves, 3D objects, lights, textures, and animation.  A movie file showcasing the animation, and an informative README are provided with the code excerpt.
 
 
 #####**SKYBOX AND TEXTURE**
