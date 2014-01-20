@@ -40,9 +40,9 @@ Let's say we want to break the "Painter" machine (the one with spray cans).  We 
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Break%20Painter.jpg)
 
-#####**FACTORY LINE BROKEN (HANDLED)**
+#####**FACTORY LINE BROKEN (AND HANDLED)**
 
-In here, we can see that the Painter machine is broken and refuses to accept glass.  The agents behind the scene have gracefully handled the problem and will withhold glass until the problem has been fixed.
+In here, we can see that the Painter machine is broken and refuses to accept glass.  The agents behind the scene have gracefully handled the problem and will withhold glass from the painter until the problem has been fixed.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Painter_Broken.jpg)
 
