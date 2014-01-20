@@ -14,4 +14,7 @@ The sphere in the background can receive shadows from both triangles and other s
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/001.jpg)
 
+#####**COLOR INTERPOLATION**
+
+The triangle interpolates colors across its vertices.  The upper vertex contains blue, the lower right vertex contains green, and the lower left vertex contains red.
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Raytracer%20Code%20Excerpts) to view code excerpt.
