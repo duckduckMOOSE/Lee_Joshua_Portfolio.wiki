@@ -14,4 +14,10 @@ Using the Catmull-Rom spline equation, my rollercoaster is drawn through a list 
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Spline%20Showcase.jpg)
 
+#####**SHADOW AND DEPTH TESTING**
+
+I have used OpenGL's version of shadow creation and z-buffering.  The teapot casts a shadow on itself and the track is drawn in front of the teapot rather than vice versa.
+
+![](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/blob/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Shadow%20Implementation.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Rollercoaster%20Simulation%20Code%20Excerpts) to view code excerpt.
