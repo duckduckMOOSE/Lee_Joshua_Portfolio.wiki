@@ -6,7 +6,7 @@ Furthermore, We were required to create "Non-Normative" events that would cause 
 
 I'm personally responsible for the interactions in the last third of the factory line.  All machines starting with the Painter (the one with the spray cans) until the truck (blue with a gray pallet).
 
-NOTE: "FactoryPanel.java" is where we combine and connect each individual team member's work.  We worked on this part of the code together.
+NOTE: "FactoryPanel.java" is where we combined and connected each individual team member's work into a coherent whole.  We worked on this part of the code together.
 
 #####**INITIAL PROGRAM VIEW**
 
