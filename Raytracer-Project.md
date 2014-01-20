@@ -10,7 +10,7 @@ The triangle in the background can receive shadows from both spheres and other t
 
 #####**RAYTRACING SPHERES**
 
-The sphere in the background can receive shadows from both triangles and other spheres.
+The sphere in the background can receive shadows from both triangles and other spheres.  Also note the Phong shading on the spheres, and the depth testing shown between separate pieces of geometry.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/001.jpg)
 
