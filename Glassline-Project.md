@@ -6,6 +6,8 @@ Furthermore, We were required to create "Non-Normative" events that would cause 
 
 I'm personally responsible for the interactions in the last third of the factory line.  All machines starting with the Painter (the one with the spray cans) until the truck (blue with a gray pallet).
 
+NOTE: "FactoryPanel.java" is were each individual team member's work is combined.  We worked on this part of the code together.
+
 #####**INITIAL PROGRAM VIEW**
 
 The panels on the right allow the user to create glass variants, produce mass quantities of them in the factory, or to break machines in the factory.  The panel on the left is a visual representation of the factory floor.
