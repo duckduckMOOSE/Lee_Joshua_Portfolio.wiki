@@ -22,5 +22,10 @@ In this panel, you can start the actual production of glass.  You can see that t
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Produce%20Glass.jpg)
 
+#####**GLASS COLLISION PREVENTION**
+
+In this picture, we can see that the truck is taking a finished piece of glass offscreen.  In the truck's absence, the factory does not simply spit glass onto the floor.  Instead, the agents behind the scene are systematically stopping conveyors and machines.  This is a systematic stop because the conveyors and machines are allowed to continue working as long as none of the glass collides or falls onto the floor.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Glass%20Pileup.jpg)
 
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
