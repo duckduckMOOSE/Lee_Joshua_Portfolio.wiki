@@ -10,7 +10,7 @@ The panels on the right allow the user to create glass variants, produce mass qu
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Initial%20Picture.jpg)
 
-#####**CREATE GLASS TYPE**
+#####**INITIAL PROGRAM VIEW**
 
 The first step is to define a type of glass to be created in the factory.  The text field allows you to name the glass type you're creating.  The checkboxes define which machines should do work on the piece of glass.  For instance, if you unchecked "Breakout" and "UVLamp", all machines except for those two would process and alter the piece of glass.
 
@@ -39,5 +39,11 @@ This panel allows you to create non-normative scenarios.  In other words, you ca
 Let's say we want to break the "Painter" machine (the one with spray cans).  We would go into the dropdown menu, select "Painter" and click the "Break" button.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Break%20Painter.jpg)
+
+#####**FACTORY LINE BROKEN (HANDLED)**
+
+In here, we can see that the Painter machine is broken and refuses to accept glass.  The agents behind the scene have gracefully handled the problem and will withhold glass until the problem has been fixed.
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/GlassLine%20Code%20Excerpts/Images/Painter_Broken.jpg)
 
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/GlassLine%20Code%20Excerpts) to view code excerpt.
