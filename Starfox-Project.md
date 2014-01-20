@@ -1,6 +1,6 @@
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Starfox%20Code%20Excerpts) to view code excerpt.
 
-The goal of this team project was to recreate Starfox in Microsoft XNA.  I was personally in charge of the creation and importing of all models, texturing, lighting, and level design.  I also handled damage taken to ship during environment collisions. 
+Starfox is done in C#.  The goal of this team project was to recreate Starfox in Microsoft XNA.  I was personally in charge of the creation and importing of all models, texturing, lighting, and level design.  I also handled damage taken to ship during environment collisions. 
 
 #####**PRIMARY CANNONS**
 
