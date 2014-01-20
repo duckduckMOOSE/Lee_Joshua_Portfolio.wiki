@@ -2,4 +2,8 @@ Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/t
 
 Using OpenGL libraries, I created a simulated rollercoaster ride.  The concepts displayed in this project include the creation of spline curves, 3D objects, lights, textures, and animation.
 
+#####**SPLINE SHOWCASE**
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Rollercoaster%20Simulation%20Code%20Excerpts/Images/Spline%20Showcase.jpg)
+
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Rollercoaster%20Simulation%20Code%20Excerpts) to view code excerpt.
