@@ -1,6 +1,6 @@
 Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/tree/master/Raytracer%20Code%20Excerpts) to view code excerpt.
 
-Created a raytracer from scratch.  Can render triangles and spheres with Phong shading(ambient, diffuse, specular).  Also handles shadows and hidden objects.  This involves calculating ray-triangle and ray-sphere collisions.   
+In this project, I've created a raytracer from scratch.  The raytracer can render triangles and spheres with Phong shading(ambient, diffuse, specular), handles shadows cast from point lights, and deals with hidden objects using a depth test.  Additionally, it can interpolate colors across a triangle's surface.  The functionality of my raytracer involves calculating lots of ray-triangle and ray-sphere collisions.
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/000.jpg)
 
