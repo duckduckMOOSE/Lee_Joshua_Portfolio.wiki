@@ -4,7 +4,7 @@ In this project, I've created a raytracer from scratch.  The raytracer can rende
 
 #####**RAYTRACING TRIANGLES**
 
-The triangle in the background can receive shadows from both spheres and other triangles.
+The triangle in the background can receive shadows from both spheres and other triangles.  Also note the Phong shading on the triangles. 
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/Raytracer%20Code%20Excerpts/Images/000.jpg)
 
