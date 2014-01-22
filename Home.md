@@ -2,7 +2,7 @@
 
 This site contains 4 projects:
 
-* [Glassline Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Glassline-Project):  A team project in which we created an agent-based system that would allow maximum throughput of glass through a glass factory's line.
+* [Glassline Project](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Glassline-Project):  A team project in which an agent-based system facilitates maximum throughput of glass through a factory.
 
 * [Rollercoaster Simulation](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Rollercoaster-Simulation):  A rollercoaster animation made using C++ and OpenGL libraries. 
 
