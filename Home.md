@@ -14,7 +14,7 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 
 ####3D Art Portfolio
 
-* [**"The Nautilus" (Game)**]():  A puzzle/adventure game set in an underwater library, inspired by "20,000 Leagues Under the Sea". 
+* [**"The Nautilus" (Game)**]():  A puzzle/adventure game set in an underwater library, inspired by Verne's _20,000 Leagues Under the Sea_. 
 
 * [**"The Nautilus" (Art Assets)**]():  A selection of assets used in original game "The Nautilus".
 
