@@ -1,6 +1,6 @@
-####Welcome to my portfolio.
+This site contains both my Programming and Art Portfolios
 
-This site contains 4 projects:
+####Programming Portfolio
 
 * [**Glassline Project**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Glassline-Project):  A team project in which an agent-based system facilitates maximum throughput of glass through a factory.
 
