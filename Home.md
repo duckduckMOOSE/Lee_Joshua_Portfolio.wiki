@@ -12,4 +12,18 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 
 * [**Starfox Project**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project):  A recreation of Nintendo 64's Starfox using the Microsoft XNA framework.
 
-####Art Portfolio
+####3D Art Portfolio
+
+* [**"The Nautilus" Art Assets**]():  A selection of assets used in original game "The Nautilus".
+
+* [**The Knight**]():  .
+
+* [**Lara Croft**]():  .
+
+* [**The Brigand**]():  .
+
+* [**M8 Avenger**]():  .
+
+* [**GlaDOS**]():  .
+
+* [**Explorer Pistol**]():  .
