@@ -1,9 +1,3 @@
-NAME: 	Joshua Lee
-
-EMAIL: 		joshual@usc.edu
-
-PHONE NUMBER:	(310) 346-4870
-
 This site contains both my Programming and Art Portfolios.
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
@@ -19,14 +13,6 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 * [**Starfox Project**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project):  A recreation of Nintendo 64's Starfox using the Microsoft XNA framework.
 
 ####3D Art Portfolio
-
-This portfolio holds a sample of my 3D projects.
-It contains props and a few rigged/animated character models.
-
-The folder titled "The Nautilus Assets" contains props used
-in a game that I co-created with Mathew Wong(mathewwo@usc.edu).
-
-NOTE:  These models were made with Maya 2013.
 
 * [**"The Nautilus" (Game)**]():  A puzzle/adventure game set in an underwater library, inspired by Verne's _20,000 Leagues Under the Sea_. 
 
