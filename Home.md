@@ -1,5 +1,7 @@
-ARTIST: 	Joshua Lee
+NAME: 	Joshua Lee
+
 EMAIL: 		joshual@usc.edu
+
 PHONE NUMBER:	(310) 346-4870
 
 This site contains both my Programming and Art Portfolios.
