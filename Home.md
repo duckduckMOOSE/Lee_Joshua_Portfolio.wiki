@@ -14,18 +14,18 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 
 ####3D Art Portfolio
 
-* [**"The Nautilus" (Game)**]():  .
+* [**"The Nautilus" (Game)**]():  The Nautilus is a first-person exploratory puzzle/adventure game set in an underwater library, inspired by Verne’s novel 20,000 Leagues Under the Sea. 
 
 * [**"The Nautilus" (Art Assets)**]():  A selection of assets used in original game "The Nautilus".
 
-* [**The Knight**]():  .
+* [**The Knight**]():  Female Knight with sword and shield.  Rigged with test animation.
 
-* [**Lara Croft**]():  .
+* [**Lara Croft**]():  Lara Croft with bow and pistol.  Rigged with idle animation.
 
-* [**The Brigand**]():  .
+* [**The Brigand**]():  Inspired by multiplayer character.  Rigged with test animation.
 
-* [**M8 Avenger**]():  .
+* [**M8 Avenger**]():  Mass Effect main rifle.
 
-* [**GlaDOS**]():  .
+* [**GlaDOS**]():  Our favorite talking potato.
 
-* [**Explorer Pistol**]():  .
+* [**Explorer Pistol**]():  Trusty Sidearm.
