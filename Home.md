@@ -14,7 +14,9 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 
 ####3D Art Portfolio
 
-* [**"The Nautilus" Art Assets**]():  A selection of assets used in original game "The Nautilus".
+* [**"The Nautilus" (Game)**]():  .
+
+* [**"The Nautilus" (Art Assets)**]():  A selection of assets used in original game "The Nautilus".
 
 * [**The Knight**]():  .
 
