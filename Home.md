@@ -12,20 +12,3 @@ To return to this page, click on the "Wiki" button in the toolbar to the right o
 
 * [**Starfox Project**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project):  A recreation of Nintendo 64's Starfox using the Microsoft XNA framework.
 
-####3D Art Portfolio
-
-* [**"The Nautilus" (Game)**]():  A puzzle/adventure game set in an underwater library, inspired by Verne's _20,000 Leagues Under the Sea_. 
-
-* [**"The Nautilus" (Art Assets)**]():  A selection of assets used in original game "The Nautilus".
-
-* [**The Knight**]():  Female Knight with sword and shield.  Rigged with test animation.
-
-* [**Lara Croft**]():  Lara Croft with bow and pistol.  Rigged with idle animation.
-
-* [**The Brigand**]():  Inspired by multiplayer character.  Rigged with test animation.
-
-* [**M8 Avenger**]():  Mass Effect main rifle.
-
-* [**GlaDOS**]():  Our favorite talking potato.
-
-* [**Explorer Pistol**]():  Trusty Sidearm.
