@@ -2,7 +2,7 @@ Click [here](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfo
 
 #####HOW TO DOWNLOAD GAME
 
-1.  Place the whole folder onto your desktop ("CTIN-484 Gold Master Build Nautilus")
+1.  Download the whole folder onto your desktop ("CTIN-484 Gold Master Build Nautilus")
 
 2.  Open folder then navigate Nautilus_x86  ->  Nautilus.exe
 
