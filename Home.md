@@ -14,12 +14,12 @@ This page contains both my Programming and Art Portfolios.
 
 ####Art Portfolio
 
-* [**_The Nautilus_(Game)**]():  Inspired by Jules Verne’s novel 20,000 Leagues Under the Sea, _The Nautilus_ is a first-person puzzle/adventure game set in an underwater library.
+* [**_The Nautilus_ (Game)**]():  Inspired by Jules Verne’s novel 20,000 Leagues Under the Sea, _The Nautilus_ is a first-person puzzle/adventure game set in an underwater library.
 
-* [**_The Nautilus_(Assets)**]():  All 3D assets created and used in _The Nautilus_.
+* [**_The Nautilus_ (Assets)**]():  All 3D assets created and used in _The Nautilus_.
 
-* [**Rigged Models**]():  
+* [**Rigged Models**]():  Character models rigged and ready for animation.
 
-* [**Miscellaneous Models**]():  
+* [**Miscellaneous Models**]():  A random variety of game props.
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
