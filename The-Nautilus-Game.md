@@ -1,7 +1,12 @@
 The Nautilus is a first-person exploratory puzzle/adventure game set in an underwater library, inspired by Jules Verne’s novel 20,000 Leagues Under the Sea.  Implementing elements of environmental storytelling, the game seeks to immerse 
 players in a strange mystery within an equally mysterious environment.  Players will seek journal pages and use hidden clues to solve environmental puzzles and gradually shed light on the story behind Captain Nemo and his ship the Nautilus. 
 
-![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Door.jpg)
 **Designers:** Joshua Lee, Mathew Wong
 
 **Usability:** Kevin Wong
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Door.jpg)
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Music.jpg)
+
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Sinking.jpg)
