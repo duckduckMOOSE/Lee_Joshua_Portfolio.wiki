@@ -18,7 +18,7 @@ This page contains both my Programming and Art Portfolios.
 
 * [**_The Nautilus_ Assets**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/The-Nautilus-Assets):  All 3D assets created and used in _The Nautilus_.
 
-* [**Rigged Models**]():  Character models rigged and ready for animation.
+* [**Rigged Models**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Rigged-Models):  Character models rigged and ready for animation.
 
 * [**Miscellaneous Models**]():  A random variety of game props ranging from potatoes to rifles.
 
