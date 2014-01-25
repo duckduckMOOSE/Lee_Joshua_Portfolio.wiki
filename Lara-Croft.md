@@ -1,8 +1,8 @@
-*  **Description:** 
+*  **Description:** Lara Croft with bow and pistol.  Rigged with idle animation.
 
-*  **Estimated Work Hours:** 
+*  **Estimated Work Hours:** 17
 
-*  **Tris:** 
+*  **Tris:** 9339 total, 1530 Bow, 1376 Pistol, 6933 Character
 
 *  **Files:** To download all models' .ma and .fbx files, go to [this](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfolio/3D%20Art%20Portfolio/Rigged%20Characters) dropbox page.
 
