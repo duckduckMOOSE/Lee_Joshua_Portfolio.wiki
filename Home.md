@@ -20,6 +20,6 @@ This page contains both my Programming and Art Portfolios.
 
 * [**Rigged Models**]():  Character models rigged and ready for animation.
 
-* [**Miscellaneous Models**]():  A random variety of game props.
+* [**Miscellaneous Models**]():  A random variety of game props ranging from potatoes to rifles.
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
