@@ -1,4 +1,4 @@
-*  **Description:** 
+*  **Description:** Inspired by multiplayer character in _Assassin's Creed Brotherhood_.  Rigged with test animation.
 
 *  **Estimated Work Hours:** 
 
