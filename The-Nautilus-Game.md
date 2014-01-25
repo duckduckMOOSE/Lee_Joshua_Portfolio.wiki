@@ -5,8 +5,12 @@ players in a strange mystery within an equally mysterious environment.  Players 
 
 **Usability:** Kevin Wong
 
-![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Door.jpg)
+#####THE MUSIC ROOM
 
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Music.jpg)
 
+#####THE WRECK
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Sinking.jpg)
+
+#####THE END
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Game/Nautilus%20Door.jpg)
