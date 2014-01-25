@@ -1,4 +1,4 @@
-*  **Description:** Prop in "The Nautilus.
+*  **Description:** Prop in "The Nautilus".
 
 *  **Estimated Work Hours:** 1
 
