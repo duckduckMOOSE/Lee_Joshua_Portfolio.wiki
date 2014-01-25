@@ -10,7 +10,7 @@
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/M8_Avenger%20Mass%20Effect/Images/Textured.jpg)
 
 #####SHADED
-![](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/blob/master/3D%20Art%20Portfolio/M8_Avenger%20Mass%20Effect/Images/Shaded.jpg)
+![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/M8_Avenger%20Mass%20Effect/Images/Shaded.jpg)
 
 #####WIREFRAME
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/M8_Avenger%20Mass%20Effect/Images/Wireframe.jpg)
