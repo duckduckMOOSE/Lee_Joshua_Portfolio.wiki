@@ -24,6 +24,6 @@ This page contains both my Programming and Art Portfolios.
 
 ####Resume
 
-Click [here]().
+*  Click [here]().
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
