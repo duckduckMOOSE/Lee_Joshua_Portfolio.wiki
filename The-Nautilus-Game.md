@@ -10,7 +10,7 @@ Click [here](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfo
 
 4.  "1920 X 1080" is the preferred resolution.  Choose "Fantastic" for graphics quality
 
-5.  Play and have fun!!
+5.  Play and have fun!!  (NOTE: This build is for PC only)
 
 #####SUMMARY
 
