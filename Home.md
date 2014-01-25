@@ -20,6 +20,6 @@ This page contains both my Programming and Art Portfolios.
 
 * [**Rigged Models**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Rigged-Models):  Character models rigged and ready for animation.
 
-* [**Miscellaneous Models**]():  A random variety of game props ranging from potatoes to rifles.
+* [**Miscellaneous Models**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Miscellaneous-Models):  A random variety of game props ranging from potatoes to rifles.
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
