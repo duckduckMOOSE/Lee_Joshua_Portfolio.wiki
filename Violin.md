@@ -1,5 +1,11 @@
 #####DESCRIPTION
 
+Description: Prop used in musical puzzle. 
+
+Estimated Work Hours: 4
+
+Tris: 1806
+
 
 #####TEXTURED
 ![](https://raw.github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/master/3D%20Art%20Portfolio/The%20Nautilus%20Assets/Violin/Images/Textured.jpg)
