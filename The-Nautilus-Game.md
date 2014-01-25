@@ -3,11 +3,6 @@ players in a strange mystery within an equally mysterious environment.  Players 
 
 **Credits:**
 
-_Designers:_
+_Designers:_ Joshua Lee, Mathew Wong
 
-Joshua Lee
-
-Mathew Wong
-_Usability:_
-
-Kevin Wong
+_Usability:_ Kevin Wong
