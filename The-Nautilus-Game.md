@@ -1,6 +1,6 @@
 Click [here](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfolio/The%20Nautilus%20Game) to download game
 
-#####HOW TO PLAY GAME
+#####HOW TO DOWNLOAD GAME
 
 #####SUMMARY
 
