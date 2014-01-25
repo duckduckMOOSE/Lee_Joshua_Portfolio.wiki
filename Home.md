@@ -22,4 +22,8 @@ This page contains both my Programming and Art Portfolios.
 
 * [**Miscellaneous Models**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Miscellaneous-Models):  A random variety of game props ranging from potatoes to rifles.
 
+####Resume
+
+Click [here]().
+
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
