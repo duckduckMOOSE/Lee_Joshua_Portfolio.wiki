@@ -1,6 +1,4 @@
-This page contains a selection of props used in original game _The Nautilus_.
-
-
+This page contains a selection of props used in the original game _The Nautilus_.
 
 *  [Bar]()
 *  [Bookshelf]()
