@@ -12,7 +12,7 @@ This page contains both my Programming and Art Portfolios.
 
 * [**Starfox Project**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/Starfox-Project):  A recreation of Nintendo 64's Starfox using the Microsoft XNA framework.
 
-####Art Portfolio (NOTE: All models made in Maya 2013)
+####Art Portfolio
 
 * [**_The Nautilus_ Game**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/The-Nautilus-Game):  Inspired by the novel _20,000 Leagues Under the Sea_, _The Nautilus_ is a puzzle-adventure game set in an underwater library.
 
