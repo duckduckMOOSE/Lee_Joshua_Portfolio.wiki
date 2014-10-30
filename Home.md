@@ -24,6 +24,6 @@ This page contains both my Programming and Art Portfolios.
 
 ####Resume
 
-*  Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/raw/master/General%20Resume.pdf) to download resume.
+*  Click [here](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/blob/master/Lee_Joshua_Resume.pdf?raw=true) to download resume.
 
 To return to this page, click on the "Wiki" button in the toolbar to the right of this textbox.
