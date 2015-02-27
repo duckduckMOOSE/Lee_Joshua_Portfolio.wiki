@@ -1,5 +1,15 @@
-This page contains miscellaneous character models and game props
+This page contains miscellaneous character models, game props, and game endvironments.
+
+#####CHARACTER MODELS
+
 
 *  [ODST Soldier](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
-
-To download all models' .ma and .fbx files, go to [this](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfolio/3D%20Art%20Portfolio/Rigged%20Characters) dropbox page.
+*  [First Person Hands](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Toon Grandfather Clock](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Great Gates](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Meadow Hills Emblem](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Moria Entrance](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Temple](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Tiger Head](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Typewriter](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
+*  [Viking Female](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
