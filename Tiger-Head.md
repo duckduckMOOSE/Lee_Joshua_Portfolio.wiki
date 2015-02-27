@@ -1,4 +1,4 @@
-*  **Description:** Mountable tiger head.  Modeled and textured for USC Advanced Game Project: Vanishing Point
+*  **Description:** Mountable tiger head.  Modeled for USC Advanced Game Project: Vanishing Point
 
 *  **Estimated Work Hours:** 5
 *  **Tris:** 2144
