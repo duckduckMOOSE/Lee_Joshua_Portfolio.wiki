@@ -1,16 +1,14 @@
-*  **Description:** Soldier clad in Halo ODST armor  Armor plates are detachable.  Runs Maya example motion capture data.
+*  **Description:** First person slightly tooned hands.  The arms are rigged with IKs and each finger has an attribute that allows them to individual curl and uncurl.
 
-*  **Estimated Work Hours:** 12
+*  **Estimated Work Hours:** 6
 
-*  **Tris:** 11087 total, 6219 Character, 4868 Armor
+*  **Tris:** 2034 per hand, 4068 total
 
-*  **Files:** To download all models' .ma and .fbx files, go to [this](https://www.dropbox.com/home/Joshua%20Lee's%203D%20Assests%20Portfolio/3D%20Art%20Portfolio/Rigged%20Characters) dropbox page.
-
-#####TEXTURED
-![](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/raw/master/3D%20Art%20Portfolio/ODST_Soldier/Images/Textured.jpg)
+#####RIGGING
+![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/First%20Person%20Hands/Screenshot%20(139).png)
 
 #####SHADED
-![](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/raw/master/3D%20Art%20Portfolio/ODST_Soldier/Images/Shaded.jpg)
+![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/First%20Person%20Hands/Screenshot%20(138).png)
 
 #####WIREFRAME
-![](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/raw/master/3D%20Art%20Portfolio/ODST_Soldier/Images/Wireframe.jpg)
+![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/First%20Person%20Hands/Screenshot%20(137).png)
