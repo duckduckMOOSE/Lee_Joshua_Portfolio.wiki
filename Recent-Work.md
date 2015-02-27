@@ -1,4 +1,4 @@
-This page contains fully rigged and/or skinned character models
+This page contains miscellaneous character models and game props
 
 *  [ODST Soldier](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/ODST-Soldier)
 
