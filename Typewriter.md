@@ -4,7 +4,7 @@
 
 *  **Tris:** 2637
 
-#####NORMAL/LIGHT MAPPED
+#####NORMAL/ LIGHT MAPPED
 ![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Typewriter/Screenshot%20(136).png)
 
 #####SHADED
