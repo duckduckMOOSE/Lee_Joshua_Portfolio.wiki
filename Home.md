@@ -14,7 +14,7 @@ This page contains both my Programming and Art Portfolios.
 
 ####Art Portfolio
 
-* [**Recent Work**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/The-Nautilus-Game):  A collection of 3D models made between 2014 and 2015.
+* [**Recent Work**](https://github.com/duckduckMOOSE/Lee_Joshua_Portfolio/wiki/Recent-Work):  A collection of 3D models made between 2014 and 2015.
 
 * [**_The Nautilus_ Game**](https://github.com/duckduckMOOSE/Lee_Joshua_Programming_Portfolio/wiki/The-Nautilus-Game):  Inspired by the novel _20,000 Leagues Under the Sea_, _The Nautilus_ is a puzzle-adventure game set in an underwater library.
 
