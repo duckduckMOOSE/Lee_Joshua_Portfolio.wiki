@@ -1,4 +1,4 @@
-*  **Description:** First person slightly tooned hands.  The arms are rigged with IKs and each finger has an attribute that allows them to individual curl and uncurl.
+*  **Description:** First person slightly tooned hands.  The arms are rigged with IKs and each finger has an attribute that allows them to individually curl and uncurl.
 
 *  **Estimated Work Hours:** 6
 
