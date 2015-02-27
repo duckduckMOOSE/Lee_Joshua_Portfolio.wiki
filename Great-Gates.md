@@ -4,6 +4,10 @@
 
 *  **Tris:** 568 per door, 1136 total
 
+#####UNITY RENDERS
+![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(86).png)
+![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(87).png)
+
 #####TEXTURED
 ![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(93).png)
 
@@ -13,6 +17,4 @@
 #####WIREFRAME
 ![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(90).png)
 
-#####UNITY RENDERS
-![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(86).png)
-![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/Great_Gate/Screenshot%20(87).png)
+
