@@ -2,7 +2,7 @@
 
 *  **Estimated Work Hours:** 6
 
-*  **Tris:** 2034 per hand, 4068 total
+*  **Tris:** 2034 per arm, 4068 total
 
 #####RIGGING
 ![](https://raw.githubusercontent.com/duckduckMOOSE/Lee_Joshua_Portfolio/master/3D%20Art%20Portfolio/First%20Person%20Hands/Screenshot%20(139).png)
