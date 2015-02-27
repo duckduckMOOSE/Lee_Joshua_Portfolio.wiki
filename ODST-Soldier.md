@@ -1,4 +1,4 @@
-*  **Description:** Soldier clad in Halo ODST armor  Armor plates are detachable.  Runs Maya example motion capture data.
+*  **Description:** Soldier clad in Halo ODST armor.  Armor plates are detachable.  Runs Maya example motion capture data.
 
 *  **Estimated Work Hours:** 12
 
